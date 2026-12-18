@@ -1,0 +1,19 @@
+series_id,series_name,regime,obs_count,avg_value,avg_change,avg_abs_change,unusual_count,unusual_share
+T10Y2Y,10Y-2Y Treasury Spread,Low,247,-0.1733,0.001296,0.02834,18,0.0729
+T10Y2Y,10Y-2Y Treasury Spread,Medium,248,0.3633,-0.002258,0.025484,15,0.0605
+T10Y2Y,10Y-2Y Treasury Spread,High,244,0.5696,0.003197,0.021393,16,0.0656
+T10Y3M,10Y-3M Treasury Spread,Low,247,-0.9636,0.006154,0.045182,19,0.0769
+T10Y3M,10Y-3M Treasury Spread,Medium,248,0.4544,-0.001815,0.040524,14,0.0565
+T10Y3M,10Y-3M Treasury Spread,High,244,0.2819,0.003934,0.033934,11,0.0451
+DGS3MO,3-Month Treasury Yield,Low,247,5.1878,-0.00413,0.013441,19,0.0769
+DGS3MO,3-Month Treasury Yield,Medium,248,4.1545,0.002863,0.014718,23,0.0927
+DGS3MO,3-Month Treasury Yield,High,244,3.9611,-0.002869,0.013033,16,0.0656
+DGS2,2-Year Treasury Yield,Low,247,4.3975,0.000729,0.045911,16,0.0648
+DGS2,2-Year Treasury Yield,Medium,248,4.2456,0.003306,0.044032,18,0.0726
+DGS2,2-Year Treasury Yield,High,244,3.6734,-0.002131,0.03418,14,0.0574
+DGS10,10-Year Treasury Yield,Low,247,4.2242,0.002024,0.044615,19,0.0769
+DGS10,10-Year Treasury Yield,Medium,248,4.6089,0.001048,0.042258,14,0.0565
+DGS10,10-Year Treasury Yield,High,244,4.243,0.001066,0.034344,11,0.0451
+DGS30,30-Year Treasury Yield,Low,247,4.4279,0.002024,0.042672,19,0.0769
+DGS30,30-Year Treasury Yield,Medium,248,5.0017,0.000242,0.036694,15,0.0605
+DGS30,30-Year Treasury Yield,High,244,4.83,0.00291,0.032254,18,0.0738

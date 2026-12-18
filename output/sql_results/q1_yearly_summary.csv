@@ -1,0 +1,19 @@
+series_id,series_name,year,obs_count,min_value,avg_value,max_value,unusual_moves
+DGS10,10-Year Treasury Yield,2024,250,3.63,4.208,4.7,19.0
+DGS10,10-Year Treasury Yield,2025,249,3.97,4.2932,4.79,10.0
+DGS10,10-Year Treasury Yield,2026,240,3.97,4.5861,5.31,15.0
+DGS2,2-Year Treasury Yield,2024,250,3.49,4.3724,5.04,16.0
+DGS2,2-Year Treasury Yield,2025,249,3.41,3.8113,4.4,13.0
+DGS2,2-Year Treasury Yield,2026,240,3.38,4.1386,4.92,19.0
+DGS30,30-Year Treasury Yield,2024,250,3.94,4.4073,4.82,19.0
+DGS30,30-Year Treasury Yield,2025,249,4.41,4.7773,5.08,18.0
+DGS30,30-Year Treasury Yield,2026,240,4.64,5.0886,5.67,15.0
+DGS3MO,3-Month Treasury Yield,2024,250,4.31,5.1813,5.52,21.0
+DGS3MO,3-Month Treasury Yield,2025,249,3.62,4.2069,4.46,16.0
+DGS3MO,3-Month Treasury Yield,2026,240,3.62,3.8974,4.39,21.0
+T10Y2Y,10Y-2Y Treasury Spread,2024,250,-0.47,-0.1644,0.33,20.0
+T10Y2Y,10Y-2Y Treasury Spread,2025,249,0.2,0.4819,0.73,14.0
+T10Y2Y,10Y-2Y Treasury Spread,2026,240,0.14,0.4475,0.74,15.0
+T10Y3M,10Y-3M Treasury Spread,2024,250,-1.57,-0.9734,0.31,20.0
+T10Y3M,10Y-3M Treasury Spread,2025,249,-0.27,0.0863,0.56,9.0
+T10Y3M,10Y-3M Treasury Spread,2026,240,0.3,0.6887,1.09,15.0

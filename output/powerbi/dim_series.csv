@@ -1,0 +1,7 @@
+series_id,series_name,unit,change_kind,frequency,is_primary,is_regime_indicator
+T10Y2Y,10Y-2Y Treasury Spread,pp,diff,"Daily, percentage points",True,True
+T10Y3M,10Y-3M Treasury Spread,pp,diff,"Daily, percentage points",False,False
+DGS3MO,3-Month Treasury Yield,%,diff,"Daily, percent",False,False
+DGS2,2-Year Treasury Yield,%,diff,"Daily, percent",False,False
+DGS10,10-Year Treasury Yield,%,diff,"Daily, percent",False,False
+DGS30,30-Year Treasury Yield,%,diff,"Daily, percent",False,False
